@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <!-- English -->
   <url>
     <loc>https://hengsengcn.com/tarpaulin/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://hengsengcn.com/tarpaulin/de/"/>
@@ -9,7 +8,6 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <!-- German -->
   <url>
     <loc>https://hengsengcn.com/tarpaulin/de/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://hengsengcn.com/tarpaulin/de/"/>
@@ -17,13 +15,11 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-  <!-- German Blog Index -->
   <url>
     <loc>https://hengsengcn.com/tarpaulin/de/ratgeber/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-  <!-- German Blog Articles -->
   <url>
     <loc>https://hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-gewichte-erklaert/</loc>
     <changefreq>monthly</changefreq>
@@ -39,7 +35,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <!-- Existing pages -->
   <url>
     <loc>https://hengsengcn.com/tarpaulin/privacy-policy.html</loc>
     <changefreq>yearly</changefreq>
