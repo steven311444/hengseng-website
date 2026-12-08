@@ -3,50 +3,50 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <!-- English -->
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.hengsengcn.com/tarpaulin/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hengsengcn.com/tarpaulin/"/>
+    <loc>https://hengsengcn.com/tarpaulin/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hengsengcn.com/tarpaulin/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hengsengcn.com/tarpaulin/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- German -->
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/de/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.hengsengcn.com/tarpaulin/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.hengsengcn.com/tarpaulin/"/>
+    <loc>https://hengsengcn.com/tarpaulin/de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hengsengcn.com/tarpaulin/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hengsengcn.com/tarpaulin/"/>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <!-- German Blog Index -->
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/</loc>
+    <loc>https://hengsengcn.com/tarpaulin/de/ratgeber/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <!-- German Blog Articles -->
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-gewichte-erklaert/</loc>
+    <loc>https://hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-gewichte-erklaert/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/leichte-vs-schwere-pvc-planen/</loc>
+    <loc>https://hengsengcn.com/tarpaulin/de/ratgeber/leichte-vs-schwere-pvc-planen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-spezifikationen/</loc>
+    <loc>https://hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-spezifikationen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <!-- Existing pages -->
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/privacy-policy.html</loc>
+    <loc>https://hengsengcn.com/tarpaulin/privacy-policy.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/terms.html</loc>
+    <loc>https://hengsengcn.com/tarpaulin/terms.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
