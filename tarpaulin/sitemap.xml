@@ -1,10 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- English -->
   <url>
     <loc>https://www.hengsengcn.com/tarpaulin/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hengsengcn.com/tarpaulin/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hengsengcn.com/tarpaulin/"/>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <!-- German -->
+  <url>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hengsengcn.com/tarpaulin/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hengsengcn.com/tarpaulin/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- German Blog Index -->
+  <url>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- German Blog: GSM comparison -->
+  <url>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/gsm-vergleich.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- Existing pages -->
   <url>
     <loc>https://www.hengsengcn.com/tarpaulin/privacy-policy.html</loc>
     <changefreq>yearly</changefreq>
