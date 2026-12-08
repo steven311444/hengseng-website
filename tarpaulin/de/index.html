@@ -26,6 +26,12 @@
   .btn-ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff;background:transparent}
   .btn:hover{opacity:.86}
 
+  .lang-switch{display:flex;align-items:center;gap:2px;margin-left:12px;font-size:13px;font-weight:600}
+  .lang-switch a{padding:5px 10px;border-radius:999px;text-decoration:none;transition:all .2s}
+  .lang-switch a.active{background:var(--navy);color:#fff}
+  .lang-switch a:not(.active){color:var(--muted)}
+  .lang-switch a:not(.active):hover{color:var(--navy);background:rgba(16,53,92,.06)}
+
   header{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.82);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
   .topbar{background:var(--navy);color:#C7D3E4;font-size:12px;padding:8px 0}
   .topbar .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
@@ -210,6 +216,7 @@
       <a href="/tarpaulin/de/ratgeber/">Blog</a>
       <a href="#contact">Kontakt</a>
     </nav>
+    <div class="lang-switch"><a href="/tarpaulin/">EN</a><a class="active" href="/tarpaulin/de/">DE</a></div>
     <a class="btn btn-orange" href="#contact">Angebot anfordern</a>
   </div>
 </header>
