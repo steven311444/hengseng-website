@@ -141,12 +141,51 @@
     footer .wrap{grid-template-columns:1fr}
   }
 </style>
+
+  <style>
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--navy);
+      margin-left: auto;
+    }
+    @media(max-width:960px){
+      nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        box-shadow: 0 4px 12px rgba(0,0,0,.1);
+        flex-direction: column;
+        padding: 20px;
+        gap: 0;
+        z-index: 1000;
+      }
+      nav.active {
+        display: flex;
+      }
+      nav a {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 15px;
+      }
+      .mobile-menu-btn {
+        display: block;
+      }
+    }
+  </style>
 </head>
 <body>
 
 <header>
   <div class="topbar">
-    <div class="wrap"><span>📧 steventan@hengsengcn.com &nbsp;|&nbsp; 📱 +86 15901838520</span><span>Reply within <b>12 working hours</b> · Free A4 sample for qualified buyers</span></div>
+    <div class="wrap"><span>📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9be8effeedfef5effaf5dbf3fef5fce8fef5fcf8f5b5f8f4f6">[email&#160;protected]</a> &nbsp;|&nbsp; 📱 +86 15901838520</span><span>Reply within <b>12 working hours</b> · Free A4 sample for qualified buyers</span></div>
   </div>
   <div class="wrap header-main">
     <a class="brand" href="#top">
@@ -158,6 +197,7 @@
       </svg>
       <span>HENGSENG<small>PVC TARPAULIN &amp; COATED FABRIC</small></span>
     </a>
+<button class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
     <nav>
       <a href="#products">Products</a>
       <a href="#applications">Applications</a>
@@ -462,7 +502,7 @@
       <div class="fields2"><input class="field" placeholder="Name"><input class="field" placeholder="Email / WhatsApp"></div>
       <div class="fields2"><input class="field" placeholder="Country"><input class="field" placeholder="Application / Product"></div>
       <input class="field" placeholder="Quantity, width, GSM or message (optional)">
-      <a class="btn btn-navy" style="display:block;text-align:center" href="mailto:steventan@hengsengcn.com?subject=Inquiry%20from%20website">Send Inquiry →</a>
+      <a class="btn btn-navy" style="display:block;text-align:center" href="/cdn-cgi/l/email-protection#fa898e9f8c9f948e9b94ba929f949d899f949d9994d4999597c5898f98909f998ec7b3948b8f938883dfc8ca9c889597dfc8ca8d9f9889938e9f">Send Inquiry →</a>
       <div class="wa-line">💬 Faster? WhatsApp: +86 15901838520</div>
     </div>
   </div>
@@ -496,12 +536,31 @@
     </div>
     <div><h5>PRODUCTS</h5><div class="links"><span><a href="#tent">Tent Fabric</a></span><span><a href="#tarpaulin">Tarpaulin</a></span><span><a href="#boat">Boat / Inflatable</a></span><span><a href="#membrane">Membrane</a></span></div></div>
     <div><h5>SUPPORT</h5><div class="links"><span><a href="#truck">Truck Cover</a></span><span><a href="#clear-pvc">Clear PVC</a></span><span><a href="#mesh">Mesh</a></span><span><a href="#faq">FAQ</a></span></div></div>
-    <div><h5>CONTACT</h5><div class="links"><span>📧 steventan@hengsengcn.com</span><span>📱 +86 15901838520</span><span>💬 WhatsApp: +86 15901838520</span></div></div>
+    <div><h5>CONTACT</h5><div class="links"><span>📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="9ae9eeffecfff4eefbf4daf2fff4fde9fff4fdf9f4b4f9f5f7">[email&#160;protected]</a></span><span>📱 +86 15901838520</span><span>💬 WhatsApp: +86 15901838520</span></div></div>
     <div class="copyright">© 2026 HENGSENG. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms</a> | <a href="sitemap.xml">Sitemap</a></div>
   </div>
 </footer>
 
 <a class="float-wa" href="https://wa.me/8615901838520?text=Hello%2C%20I%27m%20interested%20in%20PVC%20tarpaulin%20and%20coated%20fabric.">💬 WhatsApp</a>
 
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuBtn = document.querySelector('.mobile-menu-btn');
+    const nav = document.querySelector('nav');
+    if (menuBtn && nav) {
+      menuBtn.addEventListener('click', function() {
+        nav.classList.toggle('active');
+        menuBtn.textContent = nav.classList.contains('active') ? '✕' : '☰';
+      });
+      nav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          nav.classList.remove('active');
+          menuBtn.textContent = '☰';
+        });
+      });
+    }
+  });
+</script>
 </body>
 </html>
