@@ -23,21 +23,19 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-  <!-- German Blog: Gewichte erklärt -->
+  <!-- German Blog Articles -->
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-gewichte-erklaert.html</loc>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-gewichte-erklaert/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <!-- German Blog: Leicht vs. Schwer -->
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/leichte-vs-schwere-pvc-planen.html</loc>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/leichte-vs-schwere-pvc-planen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <!-- German Blog: Spezifikationen -->
   <url>
-    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-spezifikationen.html</loc>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-spezifikationen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
