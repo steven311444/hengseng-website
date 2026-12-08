@@ -23,6 +23,24 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- German Blog: Gewichte erklärt -->
+  <url>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-gewichte-erklaert.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- German Blog: Leicht vs. Schwer -->
+  <url>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/leichte-vs-schwere-pvc-planen.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- German Blog: Spezifikationen -->
+  <url>
+    <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/pvc-plane-spezifikationen.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
   <!-- German Blog: GSM comparison -->
   <url>
     <loc>https://www.hengsengcn.com/tarpaulin/de/ratgeber/gsm-vergleich.html</loc>
