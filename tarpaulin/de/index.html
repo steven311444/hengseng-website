@@ -145,6 +145,45 @@
     footer .wrap{grid-template-columns:1fr}
   }
 </style>
+
+  <style>
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      padding: 8px;
+      color: var(--navy);
+      margin-left: auto;
+    }
+    @media(max-width:960px){
+      nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        box-shadow: 0 4px 12px rgba(0,0,0,.1);
+        flex-direction: column;
+        padding: 20px;
+        gap: 0;
+        z-index: 1000;
+      }
+      nav.active {
+        display: flex;
+      }
+      nav a {
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 15px;
+      }
+      .mobile-menu-btn {
+        display: block;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -162,6 +201,7 @@
       </svg>
       <span>HENGSENG<small>PVC TARPAULIN &amp; COATED FABRIC</small></span>
     </a>
+<button class="mobile-menu-btn" aria-label="Menü öffnen">☰</button>
     <nav>
       <a href="#products">Produkte</a>
       <a href="#applications">Anwendungen</a>
@@ -521,5 +561,24 @@
 
 <a class="float-wa" href="https://wa.me/8615901838520?text=Hello%2C%20I%27m%20interested%20in%20PVC%20tarpaulin%20and%20coated%20fabric.">💬 WhatsApp</a>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const menuBtn = document.querySelector('.mobile-menu-btn');
+    const nav = document.querySelector('nav');
+    if (menuBtn && nav) {
+      menuBtn.addEventListener('click', function() {
+        nav.classList.toggle('active');
+        menuBtn.textContent = nav.classList.contains('active') ? '✕' : '☰';
+      });
+      nav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          nav.classList.remove('active');
+          menuBtn.textContent = '☰';
+        });
+      });
+    }
+  });
+</script>
+</body>
 </html>
