@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.hengsengcn.com/tarpaulin/sitemap.xml
+Sitemap: https://hengsengcn.com/sitemap.xml
