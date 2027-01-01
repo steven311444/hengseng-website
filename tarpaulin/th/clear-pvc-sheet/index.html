@@ -165,14 +165,58 @@
   .link-box a{font-weight:600;display:block;margin-bottom:6px}
   footer{border-top:1px solid var(--line);padding:26px 0;font-size:13px;color:var(--muted);text-align:center}
   @media(max-width:760px){.gallery{grid-template-columns:1fr 1fr}.grid2,.links-grid{grid-template-columns:1fr}}
+
+  /* Responsive Mobile Header & Polish */
+  html,body{overflow-x:clip}
+  .table-wrap{-webkit-overflow-scrolling:touch}
+  header{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.92);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:nowrap}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;color:var(--navy);letter-spacing:-.01em;flex-shrink:0;line-height:1.15}
+  .brand-mark{flex-shrink:0;display:block}
+  .brand-text{display:flex;flex-direction:column}
+  .brand small{display:block;font-size:9px;letter-spacing:.6px;color:var(--muted);font-weight:500;margin-top:2px;white-space:nowrap}
+  header nav{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:500;flex-wrap:nowrap;color:#333;margin-left:auto}
+  header nav a{white-space:nowrap;color:#333;transition:color .15s}
+  header nav a:hover{color:var(--orange-dark)}
+  .header-right{display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:10px}
+  .lang{font-size:12px;font-weight:600;display:flex;align-items:center;gap:2px;flex-shrink:0}
+  .lang a{padding:4px 8px;border-radius:999px;color:var(--muted);white-space:nowrap}
+  .lang a.active{background:var(--navy);color:#fff}
+  .mobile-menu-btn{display:none;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:19px;line-height:1;cursor:pointer;flex-shrink:0}
+  @media(max-width:1024px){
+    .nav-bar{padding:10px 0;gap:8px}
+    .header-right{margin-left:auto}
+    .mobile-menu-btn{display:inline-flex}
+    header nav{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(255,255,255,.98);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);box-shadow:0 14px 32px rgba(16,53,92,.12);flex-direction:column;align-items:stretch;padding:6px 20px 14px;gap:0;margin-left:0;z-index:98}
+    header nav.active{display:flex}
+    header nav a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:15px;font-weight:500;color:var(--navy);display:block;white-space:normal}
+    header nav a:last-child{border-bottom:none}
+  }
+  @media(max-width:480px){
+    .wrap{padding:0 16px}
+    .brand{font-size:16px;gap:7px}
+    .brand-mark{width:28px;height:28px}
+    .brand small{display:none}
+    .lang a{padding:4px 7px;font-size:11.5px}
+    .hero{padding:36px 0 32px}
+    h1{font-size:24px;line-height:1.3}
+    .capsule{font-size:14.5px;line-height:1.65}
+    .btn{display:block;width:100%;text-align:center;margin-right:0;margin-bottom:10px;padding:12px 18px}
+    .card{padding:20px 16px}
+    .cta-band{padding:26px 18px}
+    .badges span{font-size:12px;padding:5px 10px}
+  }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap nav-bar">
-    <a class="brand" href="/tarpaulin/th/">HENGSENG<small>ผ้าใบ PVC ยกม้วนและผ้าใบอุตสาหกรรม</small></a>
+    <a class="brand" href="/tarpaulin/th/"><svg class="brand-mark" width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="13" fill="#10355C"/><rect x="13" y="14" width="10" height="36" rx="2" fill="#FFFFFF"/><rect x="41" y="14" width="10" height="36" rx="2" fill="#FFFFFF"/><rect x="23.5" y="29" width="17" height="6" rx="1.5" fill="#C5A880"/></svg><span class="brand-text">HENGSENG<small>ผ้าใบ PVC ยกม้วนและผ้าใบอุตสาหกรรม</small></span></a>
     <nav><a href="/tarpaulin/th/">ภาพรวม</a><a href="/tarpaulin/th/pvc-tarpaulin-rolls/">ผ้าใบม้วน/คูนิล่อน</a><a href="/tarpaulin/th/truck-tarpaulin-pvc/">ผ้าใบรถบรรทุก</a><a href="/tarpaulin/th/tent-awning-pvc/">เต็นท์และกันสาด</a><a href="/tarpaulin/th/pvc-mesh-fabric/">ผ้าใบตาข่าย</a><a href="/tarpaulin/th/clear-pvc-sheet/">ผ้าใบใส PVC</a><a href="/tarpaulin/th/guide/">คู่มือจัดซื้อ</a></nav>
-    <div class="lang"><a href="/tarpaulin/clear-pvc-tarpaulin/">EN</a><a class="active" href="/tarpaulin/th/clear-pvc-sheet/">TH</a></div>
+    <div class="header-right">
+      <div class="lang"><a href="/tarpaulin/clear-pvc-tarpaulin/">EN</a><a class="active" href="/tarpaulin/th/clear-pvc-sheet/">TH</a></div>
+      <button class="mobile-menu-btn" type="button" aria-label="เปิดเมนูนำทาง" aria-expanded="false">☰</button>
+    </div>
   </div>
 </header>
 
